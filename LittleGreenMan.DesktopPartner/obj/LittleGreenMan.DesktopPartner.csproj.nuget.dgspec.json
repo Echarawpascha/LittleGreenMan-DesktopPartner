@@ -1,0 +1,79 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\Coding\\LittleGreenMan-DesktopPartnet\\LittleGreenMan.DesktopPartner\\LittleGreenMan.DesktopPartner.csproj": {}
+  },
+  "projects": {
+    "D:\\Coding\\LittleGreenMan-DesktopPartnet\\LittleGreenMan.DesktopPartner\\LittleGreenMan.DesktopPartner.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Coding\\LittleGreenMan-DesktopPartnet\\LittleGreenMan.DesktopPartner\\LittleGreenMan.DesktopPartner.csproj",
+        "projectName": "LittleGreenMan.DesktopPartner",
+        "projectPath": "D:\\Coding\\LittleGreenMan-DesktopPartnet\\LittleGreenMan.DesktopPartner\\LittleGreenMan.DesktopPartner.csproj",
+        "packagesPath": "C:\\Users\\echar\\.nuget\\packages\\",
+        "outputPath": "D:\\Coding\\LittleGreenMan-DesktopPartnet\\LittleGreenMan.DesktopPartner\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\echar\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "CommunityToolkit.Mvvm": {
+              "target": "Package",
+              "version": "[8.4.2, )"
+            },
+            "Microsoft.Extensions.DependencyInjection": {
+              "target": "Package",
+              "version": "[10.0.9, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Users\\echar\\.dotnet\\sdk\\8.0.422/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
